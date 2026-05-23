@@ -573,6 +573,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
 
+- **[Digeguigui](https://github.com/zhanghao0971/digeguigui)** 🐢 - Global reptile and exotic pet knowledge base. 633 species, AI ID, genetics calculator, health diagnosis, pricing, provenance. Free 9 MCP tools. MCP: https://api.digeguigui.com/mcp
 ## Clients
 
 - **[MBro](https://github.com/sitbon/magg/blob/main/docs/mbro.md)** - A powerful interactive terminal **M**CP **Bro**wser client with tab completion and automatic documentation that allows you to work with multiple MCP servers, manage tools, and create complex workflows using AI assistants.
